@@ -1,0 +1,884 @@
+{
+  "campus": "BMS Institute of Technology and Management (BMSIT&M) & BMS School of Architecture (BMSSA)",
+  "blocks": [
+    {
+      "common_name": "Lab Block",
+      "latitude": 13.13443,
+      "longitude": 77.56809,
+      "coordinates_verified": true,
+      "official_other_names": [
+        "Sir C.V. Raman Block",
+        "Research & Innovation Block"
+      ],
+      "room_prefix": "L- / LB- / L-CR- / LB-CR- / L-TR-",
+      "floors": {
+        "Ground_Floor": [
+          {
+            "room_number": "HW LAB",
+            "name_or_function": "Hardware Laboratory",
+            "area_sqm": 150
+          },
+          {
+            "room_number": "L-001A",
+            "name_or_function": "Laboratory",
+            "area_sqm": 180
+          },
+          {
+            "room_number": "L-01A",
+            "name_or_function": "Sports Club / Indoor Recreation",
+            "area_sqm": 200
+          },
+          {
+            "room_number": "L-002",
+            "name_or_function": "Restroom / Toilet",
+            "area_sqm": null
+          },
+          {
+            "room_number": "L-003",
+            "name_or_function": "Restroom / Toilet",
+            "area_sqm": null
+          },
+          {
+            "room_number": "L-004",
+            "name_or_function": "Laboratory (Civil / Core Engineering)",
+            "area_sqm": 270
+          },
+          {
+            "room_number": "L-005",
+            "name_or_function": "Laboratory (Civil / Core Engineering)",
+            "area_sqm": 270
+          },
+          {
+            "room_number": "L-006",
+            "name_or_function": "Laboratory",
+            "area_sqm": 152
+          },
+          {
+            "room_number": "L-007A",
+            "name_or_function": "Laboratory",
+            "area_sqm": 130
+          },
+          {
+            "room_number": "L-007B",
+            "name_or_function": "Laboratory",
+            "area_sqm": 180
+          },
+          {
+            "room_number": "L-008",
+            "name_or_function": "Restroom / Toilet",
+            "area_sqm": null
+          },
+          {
+            "room_number": "L-009",
+            "name_or_function": "Restroom / Toilet",
+            "area_sqm": null
+          },
+          {
+            "room_number": "L-010",
+            "name_or_function": "Laboratory",
+            "area_sqm": 175
+          },
+          {
+            "room_number": "L-011",
+            "name_or_function": "Laboratory",
+            "area_sqm": 89.6
+          },
+          {
+            "room_number": "L-012B",
+            "name_or_function": "Workshop",
+            "area_sqm": 205
+          },
+          {
+            "room_number": "L-013",
+            "name_or_function": "Laboratory",
+            "area_sqm": 60
+          },
+          {
+            "room_number": "L-014",
+            "name_or_function": "Maintenance Room",
+            "area_sqm": 30
+          },
+          {
+            "room_number": "BSN-001",
+            "name_or_function": "Library & Reading Room Extension (Lab Block Wing)",
+            "area_sqm": 784
+          }
+        ],
+        "1st_Floor": [
+          {
+            "room_number": "L-101",
+            "name_or_function": "Main Cafeteria",
+            "area_sqm": 763.94
+          },
+          {
+            "room_number": "L-101A",
+            "name_or_function": "Cafeteria Extension",
+            "area_sqm": 138.6
+          },
+          {
+            "room_number": "L-102 / LB-CR-102",
+            "name_or_function": "Classroom",
+            "area_sqm": 138.6
+          },
+          {
+            "room_number": "L-103",
+            "name_or_function": "Laboratory",
+            "area_sqm": 135
+          },
+          {
+            "room_number": "L-104",
+            "name_or_function": "Laboratory / Faculty Room",
+            "area_sqm": 135
+          },
+          {
+            "room_number": "L-105",
+            "name_or_function": "Restroom / Toilet",
+            "area_sqm": null
+          },
+          {
+            "room_number": "L-106",
+            "name_or_function": "Restroom / Toilet",
+            "area_sqm": null
+          },
+          {
+            "room_number": "L-107",
+            "name_or_function": "Laboratory",
+            "area_sqm": 104
+          },
+          {
+            "room_number": "L-108",
+            "name_or_function": "CAD Center",
+            "area_sqm": 104
+          },
+          {
+            "room_number": "L-109",
+            "name_or_function": "Faculty Room",
+            "area_sqm": 60
+          },
+          {
+            "room_number": "L-110",
+            "name_or_function": "Maintenance Room",
+            "area_sqm": 60
+          }
+        ],
+        "2nd_Floor": [
+          {
+            "room_number": "LB-CR-201",
+            "name_or_function": "Classroom",
+            "area_sqm": 142.2
+          },
+          {
+            "room_number": "LB-CR-202",
+            "name_or_function": "Classroom",
+            "area_sqm": 135
+          },
+          {
+            "room_number": "LB-CR-203",
+            "name_or_function": "Classroom",
+            "area_sqm": 135
+          },
+          {
+            "room_number": "LB-CR-204",
+            "name_or_function": "Classroom",
+            "area_sqm": 135
+          },
+          {
+            "room_number": "LB-CR-205",
+            "name_or_function": "Classroom",
+            "area_sqm": 135
+          },
+          {
+            "room_number": "LB-CR-206",
+            "name_or_function": "Classroom",
+            "area_sqm": 135
+          },
+          {
+            "room_number": "LB-CR-206B",
+            "name_or_function": "Laboratory",
+            "area_sqm": 45
+          },
+          {
+            "room_number": "LB-TR-207",
+            "name_or_function": "Tutorial Room",
+            "area_sqm": 72
+          },
+          {
+            "room_number": "LB-TR-207A",
+            "name_or_function": "Laboratory",
+            "area_sqm": 72
+          },
+          {
+            "room_number": "LB-TR-208",
+            "name_or_function": "Tutorial Room",
+            "area_sqm": 60
+          },
+          {
+            "room_number": "LB-TR-209",
+            "name_or_function": "Tutorial Room",
+            "area_sqm": 64
+          },
+          {
+            "room_number": "LB-TR-209A",
+            "name_or_function": "Tutorial Room",
+            "area_sqm": 60
+          },
+          {
+            "room_number": "L-210",
+            "name_or_function": "Restroom / Toilet",
+            "area_sqm": null
+          },
+          {
+            "room_number": "L-211",
+            "name_or_function": "Office Space",
+            "area_sqm": 384
+          },
+          {
+            "room_number": "L-212",
+            "name_or_function": "Seminar Hall (BSN Auditorium)",
+            "area_sqm": 360
+          },
+          {
+            "room_number": "L-213",
+            "name_or_function": "Maintenance Room",
+            "area_sqm": null
+          },
+          {
+            "room_number": "L-214",
+            "name_or_function": "Maintenance Room",
+            "area_sqm": null
+          },
+          {
+            "room_number": "L-214A",
+            "name_or_function": "Maintenance Room",
+            "area_sqm": null
+          }
+        ],
+        "3rd_Floor": [
+          {
+            "room_number": "L-CR-301",
+            "name_or_function": "Classroom",
+            "area_sqm": 135
+          },
+          {
+            "room_number": "L-CR-302",
+            "name_or_function": "Classroom",
+            "area_sqm": 135
+          },
+          {
+            "room_number": "L-CR-303",
+            "name_or_function": "Classroom",
+            "area_sqm": 135
+          },
+          {
+            "room_number": "L-CR-304",
+            "name_or_function": "Classroom",
+            "area_sqm": 135
+          },
+          {
+            "room_number": "L-CR-305",
+            "name_or_function": "Classroom",
+            "area_sqm": 135
+          },
+          {
+            "room_number": "L-CR-306",
+            "name_or_function": "CAD Center",
+            "area_sqm": 135
+          },
+          {
+            "room_number": "L-CR-307",
+            "name_or_function": "Cabin for Head of Department (HOD)",
+            "area_sqm": 60
+          },
+          {
+            "room_number": "L-CR-308",
+            "name_or_function": "Tutorial Room",
+            "area_sqm": 60
+          },
+          {
+            "room_number": "L-CR-309",
+            "name_or_function": "Tutorial Room",
+            "area_sqm": 60
+          },
+          {
+            "room_number": "L-CR-310",
+            "name_or_function": "Laboratory",
+            "area_sqm": 88
+          },
+          {
+            "room_number": "L-310A",
+            "name_or_function": "Faculty Room",
+            "area_sqm": 72
+          },
+          {
+            "room_number": "L-311",
+            "name_or_function": "Maintenance Room",
+            "area_sqm": 18
+          },
+          {
+            "room_number": "L-312",
+            "name_or_function": "Faculty Room",
+            "area_sqm": 360
+          },
+          {
+            "room_number": "L-314",
+            "name_or_function": "Placement Office",
+            "area_sqm": 384
+          },
+          {
+            "room_number": "L-315",
+            "name_or_function": "Restroom / Toilet",
+            "area_sqm": null
+          },
+          {
+            "room_number": "L-316",
+            "name_or_function": "Restroom / Toilet",
+            "area_sqm": null
+          }
+        ],
+        "4th_Floor": [
+          {
+            "room_number": "L-CR-401",
+            "name_or_function": "Classroom",
+            "area_sqm": 135
+          },
+          {
+            "room_number": "L-CR-402",
+            "name_or_function": "Classroom",
+            "area_sqm": 135
+          },
+          {
+            "room_number": "L-CR-403",
+            "name_or_function": "Classroom",
+            "area_sqm": 135
+          },
+          {
+            "room_number": "L-404A",
+            "name_or_function": "Computer Centre (PG / MCA)",
+            "area_sqm": 202
+          },
+          {
+            "room_number": "L-404B",
+            "name_or_function": "Additional Workshop",
+            "area_sqm": 257
+          },
+          {
+            "room_number": "L-TR-407",
+            "name_or_function": "Cabin for Head of Department (HOD)",
+            "area_sqm": 60
+          },
+          {
+            "room_number": "L-TR-408",
+            "name_or_function": "Tutorial Room (PG / Management)",
+            "area_sqm": 60
+          },
+          {
+            "room_number": "L-TR-409",
+            "name_or_function": "Tutorial Room (PG / Management)",
+            "area_sqm": 60
+          },
+          {
+            "room_number": "L-CR-410",
+            "name_or_function": "Laboratory",
+            "area_sqm": 88
+          },
+          {
+            "room_number": "L-411A",
+            "name_or_function": "Laboratory",
+            "area_sqm": 123.9
+          },
+          {
+            "room_number": "L-411B",
+            "name_or_function": "Laboratory (ProtoEdge Skill Lab)",
+            "area_sqm": 111.4
+          },
+          {
+            "room_number": "L-411C",
+            "name_or_function": "Laboratory",
+            "area_sqm": 116.3
+          },
+          {
+            "room_number": "L-413",
+            "name_or_function": "Computer Centre",
+            "area_sqm": 53.9
+          },
+          {
+            "room_number": "L-414",
+            "name_or_function": "Restroom / Toilet",
+            "area_sqm": null
+          },
+          {
+            "room_number": "L-415",
+            "name_or_function": "Restroom / Toilet",
+            "area_sqm": null
+          },
+          {
+            "room_number": "L-415A",
+            "name_or_function": "Restroom / Toilet",
+            "area_sqm": null
+          },
+          {
+            "room_number": "L-416",
+            "name_or_function": "Restroom / Toilet",
+            "area_sqm": null
+          },
+          {
+            "room_number": "L-417A",
+            "name_or_function": "Faculty Room",
+            "area_sqm": 72
+          },
+          {
+            "room_number": "L-418",
+            "name_or_function": "Faculty Room",
+            "area_sqm": 354
+          }
+        ],
+        "5th_Floor": [
+          {
+            "room_number": "L-CR-501",
+            "name_or_function": "Classroom",
+            "area_sqm": 135
+          },
+          {
+            "room_number": "L-CR-502",
+            "name_or_function": "Classroom",
+            "area_sqm": 135
+          },
+          {
+            "room_number": "L-CR-503",
+            "name_or_function": "Classroom",
+            "area_sqm": 135
+          },
+          {
+            "room_number": "L-504",
+            "name_or_function": "Classroom",
+            "area_sqm": 129.4
+          },
+          {
+            "room_number": "L-505",
+            "name_or_function": "Classroom",
+            "area_sqm": 140.1
+          },
+          {
+            "room_number": "L-506",
+            "name_or_function": "Classroom",
+            "area_sqm": 127.8
+          },
+          {
+            "room_number": "L-TR-507",
+            "name_or_function": "Cabin for Head of Department (HOD)",
+            "area_sqm": 54.18
+          },
+          {
+            "room_number": "L-TR-508",
+            "name_or_function": "Classroom (Post Graduate)",
+            "area_sqm": 59.04
+          },
+          {
+            "room_number": "L-TR-509",
+            "name_or_function": "Classroom (Post Graduate)",
+            "area_sqm": 56.88
+          },
+          {
+            "room_number": "L-510",
+            "name_or_function": "Faculty Room / Computer Lab",
+            "area_sqm": 72
+          },
+          {
+            "room_number": "L-511A",
+            "name_or_function": "Laboratory (DBMS / Problem Solving Lab)",
+            "area_sqm": 123.9
+          },
+          {
+            "room_number": "L-511B",
+            "name_or_function": "Laboratory (English Language Lab)",
+            "area_sqm": 111.4
+          },
+          {
+            "room_number": "L-511C",
+            "name_or_function": "Laboratory",
+            "area_sqm": 116.3
+          },
+          {
+            "room_number": "L-518",
+            "name_or_function": "Faculty Room",
+            "area_sqm": 354
+          }
+        ]
+      }
+    },
+    {
+      "common_name": "Main Block",
+      "latitude": 13.13344,
+      "longitude": 77.567352,
+      "coordinates_verified": true,
+      "official_other_names": [
+        "Sir M. Visvesvaraya Block",
+        "Sir M.V. Block",
+        "Block I",
+        "Academic Block"
+      ],
+      "room_prefix": "A-",
+      "floors": {
+        "Ground_Floor": [
+          {
+            "room_number": "A-001",
+            "name_or_function": "Central Store",
+            "area_sqm": 24.03
+          },
+          {
+            "room_number": "A-002",
+            "name_or_function": "Principal / Director's Office",
+            "area_sqm": 105.11
+          },
+          {
+            "room_number": "A-003",
+            "name_or_function": "Staff Pantry",
+            "area_sqm": 7.8
+          },
+          {
+            "room_number": "A-004",
+            "name_or_function": "Exam Control Office",
+            "area_sqm": 68.87
+          },
+          {
+            "room_number": "A-005",
+            "name_or_function": "Exam Control Office",
+            "area_sqm": null
+          },
+          {
+            "room_number": "A-022",
+            "name_or_function": "UG Engineering Classroom",
+            "area_sqm": 101.56
+          },
+          {
+            "room_number": "A-023",
+            "name_or_function": "UG Engineering Laboratory",
+            "area_sqm": 105.36
+          }
+        ],
+        "1st_Floor": [
+          {
+            "room_number": "A-101",
+            "name_or_function": "UG Classroom (Mechanical / 1st Year)",
+            "area_sqm": 105.11
+          },
+          {
+            "room_number": "A-102",
+            "name_or_function": "UG Classroom",
+            "area_sqm": 105.11
+          },
+          {
+            "room_number": "A-103",
+            "name_or_function": "UG Classroom (Mechanical)",
+            "area_sqm": 105.11
+          },
+          {
+            "room_number": "A-104",
+            "name_or_function": "UG Classroom (Mechanical)",
+            "area_sqm": 105.11
+          }
+        ],
+        "2nd_Floor": [
+          {
+            "room_number": "A-201",
+            "name_or_function": "UG Classroom",
+            "area_sqm": 105.11
+          },
+          {
+            "room_number": "A-202",
+            "name_or_function": "UG Classroom",
+            "area_sqm": 105.11
+          },
+          {
+            "room_number": "A-206",
+            "name_or_function": "PG Computer Centre",
+            "area_sqm": 205
+          },
+          {
+            "room_number": "A-227",
+            "name_or_function": "Committee & Coordination Meeting Room",
+            "area_sqm": null
+          }
+        ],
+        "3rd_Floor": [
+          {
+            "room_number": "A-301",
+            "name_or_function": "UG Classroom (EEE)",
+            "area_sqm": 105.11
+          },
+          {
+            "room_number": "A-302",
+            "name_or_function": "UG Classroom (EEE)",
+            "area_sqm": 105.11
+          },
+          {
+            "room_number": "A-303",
+            "name_or_function": "UG Classroom",
+            "area_sqm": 105.11
+          }
+        ]
+      },
+      "notes": "Houses core administrative offices, Central Library/Digital Browsing wing, Mechanical Engineering, and Electrical & Electronics Engineering (EEE) departments. The block is also used for First-Year B.E. sections and includes the Mac Innovation Centre."
+    },
+    {
+      "common_name": "BSN Block",
+      "latitude": 13.13397,
+      "longitude": 77.56806,
+      "coordinates_verified": true,
+      "official_other_names": [
+        "B.S. Narayan Block",
+        "Block II"
+      ],
+      "room_prefix": "BSN- / BSN-CR- / BSNR-CR-",
+      "floors": {
+        "Ground_Floor": [
+          {
+            "room_number": "BSN-001",
+            "name_or_function": "Library & Reading Room Extension",
+            "area_sqm": 784
+          },
+          {
+            "room_number": "NCC-OFFICE",
+            "name_or_function": "BMSIT&M NCC Office (39/17 COY - 39 KAR BN NCC)",
+            "area_sqm": null
+          }
+        ],
+        "1st_Floor": [
+          {
+            "room_number": "BSN-CR-101",
+            "name_or_function": "UG Engineering Classroom",
+            "area_sqm": 128
+          },
+          {
+            "room_number": "BSN-CR-102",
+            "name_or_function": "UG Engineering Tutorial Room",
+            "area_sqm": 80
+          },
+          {
+            "room_number": "BSN-CR-103",
+            "name_or_function": "UG Engineering Classroom (CSE)",
+            "area_sqm": 96
+          },
+          {
+            "room_number": "BSN-CR-104",
+            "name_or_function": "PG Computer Applications (MCA) Classroom",
+            "area_sqm": 96
+          }
+        ],
+        "2nd_Floor": [
+          {
+            "room_number": "BSN-CR-201",
+            "name_or_function": "PG Management / MCA Classroom",
+            "area_sqm": 99.6
+          },
+          {
+            "room_number": "BSN-CR-202",
+            "name_or_function": "PG Management Classroom",
+            "area_sqm": 96.28
+          },
+          {
+            "room_number": "BSN-CR-203",
+            "name_or_function": "PG Management Classroom",
+            "area_sqm": 98.4
+          },
+          {
+            "room_number": "BSN-CR-204",
+            "name_or_function": "PG Computer Applications (MCA) Classroom",
+            "area_sqm": 95.12
+          },
+          {
+            "room_number": "BSN-206",
+            "name_or_function": "BSN Seminar Hall",
+            "area_sqm": 128
+          },
+          {
+            "room_number": "BSN-CR-209",
+            "name_or_function": "PG Computer Laboratory",
+            "area_sqm": 96.33
+          },
+          {
+            "room_number": "BSN-CR-211",
+            "name_or_function": "PG Language Laboratory",
+            "area_sqm": null
+          }
+        ],
+        "3rd_Floor": [
+          {
+            "room_number": "BSN-CR-301",
+            "name_or_function": "UG Engineering Classroom",
+            "area_sqm": 103.74
+          },
+          {
+            "room_number": "BSN-CR-302",
+            "name_or_function": "UG Engineering Classroom (AIML)",
+            "area_sqm": 95.12
+          },
+          {
+            "room_number": "BSN-CR-303",
+            "name_or_function": "UG Engineering Classroom (AIML)",
+            "area_sqm": null
+          },
+          {
+            "room_number": "BSN-CR-304",
+            "name_or_function": "UG Engineering Laboratory / Classroom (AIML)",
+            "area_sqm": 98.4
+          },
+          {
+            "room_number": "BSN-CR-306",
+            "name_or_function": "UG Engineering Laboratory (ECE / Analog & Digital Comm)",
+            "area_sqm": 95.94
+          },
+          {
+            "room_number": "BSN-CR-307",
+            "name_or_function": "UG Engineering Laboratory",
+            "area_sqm": null
+          }
+        ],
+        "4th_Floor": [
+          {
+            "room_number": "BSN-CR-401",
+            "name_or_function": "UG Engineering Classroom (CSBS)",
+            "area_sqm": null
+          },
+          {
+            "room_number": "BSN-CR-402",
+            "name_or_function": "UG Engineering Classroom (AIML)",
+            "area_sqm": null
+          },
+          {
+            "room_number": "BSN-CR-403",
+            "name_or_function": "UG Engineering Classroom (AIML)",
+            "area_sqm": null
+          }
+        ],
+        "5th_Floor": [
+          {
+            "room_number": "BSN-CR-501",
+            "name_or_function": "UG Engineering Laboratory",
+            "area_sqm": 104.13
+          },
+          {
+            "room_number": "BSN-CR-502",
+            "name_or_function": "UG Engineering Classroom",
+            "area_sqm": 63.96
+          },
+          {
+            "room_number": "BSN-CR-503",
+            "name_or_function": "UG Engineering Classroom (AIML)",
+            "area_sqm": null
+          },
+          {
+            "room_number": "BSN-CR-504",
+            "name_or_function": "UG Engineering Classroom (AIML)",
+            "area_sqm": null
+          },
+          {
+            "room_number": "BSN-505",
+            "name_or_function": "PG Engineering Laboratory",
+            "area_sqm": 68.06
+          },
+          {
+            "room_number": "BSN-CR-508",
+            "name_or_function": "UG Engineering Classroom (AIML)",
+            "area_sqm": null
+          }
+        ]
+      },
+      "notes": "Houses AIML, CSBS, ECE labs, MBA, MCA, and the NCC office."
+    },
+    {
+      "common_name": "Architecture Block",
+      "latitude": 13.1325,
+      "longitude": 77.56839,
+      "coordinates_verified": true,
+      "official_other_names": [
+        "BMS School of Architecture (BMSSA)",
+        "Block A (4,610 sq.m.) & Block B / B.S. Narayan Architecture Block (4,084 sq.m.)"
+      ],
+      "room_prefix": "BMSSA Block A / Block B (No public alphanumeric door codes published)",
+      "floors": {
+        "Ground_Floor": [
+          {
+            "room_number": "G-01",
+            "name_or_function": "Classroom",
+            "area_sqm": null
+          },
+          {
+            "room_number": "G-02 to G-04",
+            "name_or_function": "3 Design Studio Rooms",
+            "area_sqm": null
+          },
+          {
+            "room_number": "G-05",
+            "name_or_function": "Material Library",
+            "area_sqm": null
+          },
+          {
+            "room_number": "G-06",
+            "name_or_function": "Seminar Hall",
+            "area_sqm": null
+          },
+          {
+            "room_number": "G-07",
+            "name_or_function": "Fire Command Centre & Administrative Offices",
+            "area_sqm": null
+          }
+        ],
+        "1st_Floor": [
+          {
+            "room_number": "1F-01 to 1F-02",
+            "name_or_function": "2 Architectural Workshops (Carpentry / Model Making)",
+            "area_sqm": null
+          },
+          {
+            "room_number": "1F-03 to 1F-04",
+            "name_or_function": "2 Exhibition Rooms",
+            "area_sqm": null
+          },
+          {
+            "room_number": "1F-05",
+            "name_or_function": "Open Discussion & Exhibition Area",
+            "area_sqm": null
+          },
+          {
+            "room_number": "1F-06",
+            "name_or_function": "Student Room",
+            "area_sqm": null
+          },
+          {
+            "room_number": "1F-07",
+            "name_or_function": "Art Studio",
+            "area_sqm": null
+          }
+        ],
+        "2nd_Floor": [
+          {
+            "room_number": "2F-01 to 2F-06",
+            "name_or_function": "6 Lecture Classrooms & Design Studios",
+            "area_sqm": null
+          }
+        ],
+        "3rd_Floor": [
+          {
+            "room_number": "3F-01 to 3F-02",
+            "name_or_function": "2 Workshops (Climatology / Construction)",
+            "area_sqm": null
+          },
+          {
+            "room_number": "3F-03 to 3F-04",
+            "name_or_function": "2 Exhibition Rooms & Critique Spaces",
+            "area_sqm": null
+          }
+        ],
+        "4th_Floor": [
+          {
+            "room_number": "4F-01 to 4F-06",
+            "name_or_function": "6 Lecture Classrooms & Upper-Year Studios",
+            "area_sqm": null
+          }
+        ]
+      },
+      "notes": "Operates as an independent Council of Architecture (CoA) institution (BMSSA) adjacent to the main engineering campus, split into Block A and Block B (B.S. Narayan Architecture Block)."
+    }
+  ]
+}
